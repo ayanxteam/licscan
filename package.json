@@ -1,0 +1,14 @@
+{
+  "name": "licscan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Filip Novotny",
+  "bin": {
+    "licscan": "./src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
